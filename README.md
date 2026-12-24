@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.0, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/consult-anything/issues/new/choose).
+> **Version 0.1.2, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/consult-anything/issues/new/choose).
 
 A business consultant skill for owners and managers who want to fix a problem in their company themselves. It runs a structured interview, maps the process, finds the real bottleneck and its root cause, and turns it into a measured action plan with an optional automation, a one-file dashboard and a follow-up check after six to eight weeks.
 

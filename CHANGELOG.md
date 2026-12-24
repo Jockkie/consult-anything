@@ -2,6 +2,17 @@
 
 All notable changes to Consult Anything are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-24
+
+### Fixed
+
+- `anonymize.py` now also removes Dutch compound columns such as Contactpersoon, Geboortedatum, Huisnummer and Woonplaats, and masks IBANs. In earlier versions these could stay in the output: run older exports again before you share them.
+- `anonymize.py` reads CSV files saved by Excel in the Windows encoding instead of stopping with an error.
+- The Claude Code guard only acts when the skill was really used in the session. A folder with the same name, or the skill being mentioned, no longer sets it off.
+- `bottleneck.py` could name the wrong step when a step had an empty capacity field next to a known throughput.
+- `bottleneck.py` explains what to change when a dossier contains text such as "about 40" instead of a number.
+- Removed a link to a repository that is not public.
+
 ## [0.1.1] - 2026-11-23
 
 ### Added

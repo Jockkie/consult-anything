@@ -21,24 +21,33 @@ import json
 import sys
 
 
+def number(value):
+    """Return a float, or stop with a message a person can act on."""
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        sys.exit(f"Not a number in the dossier: {value!r}. Use a plain number, or low and high for a range.")
+
+
 def point(field):
     """Return (value, label, is_range) for a {value|low/high, label} field."""
     if not isinstance(field, dict):
         return None, "unknown", False
     label = field.get("label", "unknown")
     if field.get("value") is not None:
-        return float(field["value"]), label, False
+        return number(field["value"]), label, False
     low, high = field.get("low"), field.get("high")
     if low is not None and high is not None:
-        return (float(low) + float(high)) / 2.0, label, True
+        return (number(low) + number(high)) / 2.0, label, True
     return None, label, False
 
 
 def analyse(dossier, hours_per_day):
     rows = []
     for step in dossier.get("steps", []):
-        cap_field = step.get("capacity_per_week") or step.get("throughput_per_week")
-        tp, tp_label, tp_range = point(cap_field)
+        tp, tp_label, tp_range = point(step.get("capacity_per_week"))
+        if tp is None or tp_label == "unknown":  # an empty capacity field must not hide a known throughput
+            tp, tp_label, tp_range = point(step.get("throughput_per_week"))
         queue, q_label, _ = point(step.get("queue"))
         rework, _, _ = point(step.get("rework_pct"))
         lead_days, _, _ = point(step.get("lead_time_days"))
