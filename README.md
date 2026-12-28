@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.2, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/consult-anything/issues/new/choose).
+> **Version 0.1.3, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/consult-anything/issues/new/choose).
 
 A business consultant skill for owners and managers who want to fix a problem in their company themselves. It runs a structured interview, maps the process, finds the real bottleneck and its root cause, and turns it into a measured action plan with an optional automation, a one-file dashboard and a follow-up check after six to eight weeks.
 
@@ -100,8 +100,10 @@ The core cycle is inspired by Nick Saraev's six-step AI consulting method, exten
 
 | Skill | For |
 |-------|-----|
-| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Forge](https://github.com/Jockkie/forge-skill) | Anyone whose agent should read first and guess less |
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
 | [Copywrite Me](https://github.com/Jockkie/copywrite-me) | Anyone who needs a text that sells |
+| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
 | [Find My Ikigai](https://github.com/Jockkie/find-my-ikigai) | Anyone looking for what makes life worth living |
 | [Align My Astro](https://github.com/Jockkie/align-my-astro) | Anyone who likes a daily reflection |
 
@@ -114,6 +116,8 @@ The skill refers you to the right type of professional when a problem needs one.
 - Website: https://www.jockkie.com
 - Email: info@jockkie.com
 - The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## License
 

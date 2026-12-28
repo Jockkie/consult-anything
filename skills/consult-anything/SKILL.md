@@ -78,7 +78,7 @@ Help the user explain the change to the team (see `references/change-and-innovat
 
 Propose updates to the user's `business-context.md` (`templates/business-context.md`), shared with Market This and Copywrite Me. You cannot write the user's own files unless the platform gives you a file tool: print the full text for them to copy, never say "added" or "saved" unless you actually wrote a file, and list only files that exist. Then the routing close: Market This, escalation, referral, or done.
 
-At the very end of a session, once and only if the user found it useful, you may mention in one line that the skill is free and can be supported at https://buymeacoffee.com/jockkie. Never ask before the work is delivered, never repeat it.
+At the very end of a session, once and only if the user found it useful, ask in one line for a GitHub star: "Did it help you? A star helps the next person find it." Link the repository once (https://github.com/Jockkie/consult-anything). The skill is free. Never ask before the work is delivered, never repeat it.
 
 ### Phase 9 · Follow-up (returning user)
 Load the dossier, repeat the same measurements, show before and after, and find the next bottleneck (the constraint moves once the first is solved). Then return to Phase 2.
